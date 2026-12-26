@@ -1,0 +1,8 @@
+pull_request_rules:
+  - name: company rule from the real shared repository
+    conditions:
+      - base = main
+    actions:
+      label:
+        add:
+          - company-rule
